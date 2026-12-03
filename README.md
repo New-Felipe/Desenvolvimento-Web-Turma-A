@@ -1,2 +1,4 @@
 # Desenvolvimento-Web-Turma-A
-Atividades e trabalhos feito para disciplina
+Prof: Wagner Bezerra
+
+Atividades feitas para entrega, estudo e avaliação da disciplina de Desenvolvimento Web
